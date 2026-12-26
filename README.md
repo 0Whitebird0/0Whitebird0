@@ -27,8 +27,14 @@
 
 <img src="./assets/code.svg" width="21" height="21" align="center" alt=""> &nbsp; **언어** &nbsp; Kotlin · Java
 
-<img src="./assets/phone.svg" width="21" height="21" align="center" alt=""> &nbsp; **화면·상태** &nbsp; Jetpack Compose · ViewModel · StateFlow
+<img src="./assets/phone.svg" width="21" height="21" align="center" alt=""> &nbsp; **UI** &nbsp; Jetpack Compose · XML · ViewBinding
 
-<img src="./assets/database.svg" width="21" height="21" align="center" alt=""> &nbsp; **데이터** &nbsp; Coroutines · Retrofit · Room
+<img src="./assets/puzzle-piece.svg" width="21" height="21" align="center" alt=""> &nbsp; **아키텍처** &nbsp; MVVM · Repository Pattern · ViewModel
+
+<img src="./assets/arrow-sync.svg" width="21" height="21" align="center" alt=""> &nbsp; **비동기** &nbsp; Coroutines · Flow · StateFlow
+
+<img src="./assets/database.svg" width="21" height="21" align="center" alt=""> &nbsp; **데이터** &nbsp; Retrofit · OkHttp · Room
+
+<img src="./assets/alert.svg" width="21" height="21" align="center" alt=""> &nbsp; **Android** &nbsp; WorkManager · AlarmManager · FCM
 
 <img src="./assets/checkmark-circle.svg" width="21" height="21" align="center" alt=""> &nbsp; **테스트** &nbsp; JUnit · kotlinx-coroutines-test
