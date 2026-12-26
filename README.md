@@ -1,5 +1,6 @@
 # 신한석 <sub>Android Developer</sub>
 
+**이메일** &nbsp; [sshhss031227@gmail.com](mailto:sshhss031227@gmail.com)<br>
 **학력** &nbsp; 한성대학교 컴퓨터공학부 · 2027년 2월 졸업 예정<br>
 **활동** &nbsp; UMC 9기·10기 Android 파트<br>
 **자격** &nbsp; 정보처리기사<br>
