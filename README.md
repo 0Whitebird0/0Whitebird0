@@ -48,9 +48,9 @@
 
 ---
 
-<a href="https://github.com/0Whitebird0/Pace_android"><img align="left" src="./assets/pace.svg" width="78" height="78" alt="Pace 개인 저장소"></a>
+<a href="https://github.com/0Whitebird0/Pace_android/tree/develop"><img align="left" src="./assets/pace.svg" width="78" height="78" alt="Pace 개인 저장소"></a>
 
-**[Pace](https://github.com/0Whitebird0/Pace_android)** &nbsp; Android 팀장<br>
+**[Pace](https://github.com/0Whitebird0/Pace_android/tree/develop)** &nbsp; Android 팀장 &nbsp; [팀 README](https://github.com/UMCTeamPace/Pace_android/blob/develop/README.md) · [개인 포크 README](https://github.com/0Whitebird0/Pace_android/blob/develop/README.md)<br>
 <sub>2026.01 ~ 2026.07 · 미출시</sub><br>
 약속 장소까지의 경로를 찾고 일정에 맞춰 출발 알림을 설정하는 캘린더 앱<br clear="left">
 
